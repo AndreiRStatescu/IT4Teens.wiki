@@ -22,7 +22,8 @@ print("Suma este " + suma)
 ```
 
 - Exemplul 3: cate numere pare sunt intr-un array
-```n = 5
+```
+n = 5
 a = [4,-6,3,0,2]
 pare = 0
 for (x = 0; x < n; x = x + 1) {
@@ -30,6 +31,7 @@ for (x = 0; x < n; x = x + 1) {
         pare = pare + 1
     }
 }
-print("Avem " + pare + " numere pare in array")```
+print("Avem " + pare + " numere pare in array")
+```
 
 - Probleme cu care putem exerseza si aprofunda:
