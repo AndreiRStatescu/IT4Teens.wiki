@@ -34,9 +34,28 @@ for (x = 0; x < n; x = x + 1) {
 print("Avem " + pare + " numere pare in array")
 ```
 
-Probleme cu care putem exerseza si aprofunda:
+Probleme cu IF:
 * https://www.pbinfo.ro/?pagina=probleme&id=109
 * https://www.pbinfo.ro/?pagina=probleme&id=105
 * https://www.pbinfo.ro/?pagina=probleme&id=832
 * https://www.pbinfo.ro/?pagina=probleme&id=469
 * https://www.pbinfo.ro/?pagina=probleme&id=106
+
+Probleme cu FOR:
+* https://www.pbinfo.ro/?pagina=probleme&id=327
+* https://www.pbinfo.ro/?pagina=probleme&id=328
+* https://www.pbinfo.ro/?pagina=probleme&id=330
+* https://www.pbinfo.ro/?pagina=probleme&id=331
+* https://www.pbinfo.ro/?pagina=probleme&id=1362
+* https://www.pbinfo.ro/?pagina=probleme&id=2299
+
+Probleme cu array-uri:
+* https://www.pbinfo.ro/?pagina=probleme&id=633
+* https://www.pbinfo.ro/?pagina=probleme&id=546
+* https://www.pbinfo.ro/?pagina=probleme&id=488
+* https://www.pbinfo.ro/?pagina=probleme&id=489
+* https://www.pbinfo.ro/?pagina=probleme&id=486
+* https://www.pbinfo.ro/?pagina=probleme&id=553
+* https://www.pbinfo.ro/?pagina=probleme&id=547
+* https://www.pbinfo.ro/?pagina=probleme&id=490
+* https://www.pbinfo.ro/?pagina=probleme&id=491
