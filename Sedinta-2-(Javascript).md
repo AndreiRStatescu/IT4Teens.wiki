@@ -1,6 +1,6 @@
-Pentru a rula javascript online putem folosi: https://rextester.com/l/js_online_compiler
+Pentru a rula **javascript** online putem folosi: https://rextester.com/l/js_online_compiler
 
-Exemplul 1: afisarea numerelor de la a la b
+**Exemplul 1**: afisarea numerelor de la a la b
 
 ```
 a = 10;
@@ -11,7 +11,7 @@ for (x = a; x <= b; x = x + 1) {
 }
 ```
 
-Exemplul 2: suma numerelor dintr-un array
+**Exemplul 2**: suma numerelor dintr-un array
 ```
 n = 5
 a = [4,-6,3,0,2]
@@ -24,7 +24,7 @@ for (x = 0; x < n; x = x + 1) {
 print("Suma este " + suma)
 ```
 
-Exemplul 3: cate numere pare sunt intr-un array
+**Exemplul 3**: cate numere pare sunt intr-un array
 ```
 n = 5
 a = [4,-6,3,0,2]
@@ -39,14 +39,14 @@ for (x = 0; x < n; x = x + 1) {
 print("Avem " + pare + " numere pare in array")
 ```
 
-Probleme cu IF:
+Probleme cu **IF**:
 * https://www.pbinfo.ro/?pagina=probleme&id=109
 * https://www.pbinfo.ro/?pagina=probleme&id=105
 * https://www.pbinfo.ro/?pagina=probleme&id=832
 * https://www.pbinfo.ro/?pagina=probleme&id=469
 * https://www.pbinfo.ro/?pagina=probleme&id=106
 
-Probleme cu FOR:
+Probleme cu **FOR**:
 * https://www.pbinfo.ro/?pagina=probleme&id=327
 * https://www.pbinfo.ro/?pagina=probleme&id=328
 * https://www.pbinfo.ro/?pagina=probleme&id=330
@@ -54,7 +54,7 @@ Probleme cu FOR:
 * https://www.pbinfo.ro/?pagina=probleme&id=1362
 * https://www.pbinfo.ro/?pagina=probleme&id=2299
 
-Probleme cu array-uri:
+Probleme cu **array-uri**:
 * https://www.pbinfo.ro/?pagina=probleme&id=633
 * https://www.pbinfo.ro/?pagina=probleme&id=546
 * https://www.pbinfo.ro/?pagina=probleme&id=488
