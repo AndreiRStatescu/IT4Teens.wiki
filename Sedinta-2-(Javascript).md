@@ -35,3 +35,8 @@ print("Avem " + pare + " numere pare in array")
 ```
 
 - Probleme cu care putem exerseza si aprofunda:
+https://www.pbinfo.ro/?pagina=probleme&id=109
+https://www.pbinfo.ro/?pagina=probleme&id=105
+https://www.pbinfo.ro/?pagina=probleme&id=832
+https://www.pbinfo.ro/?pagina=probleme&id=469
+https://www.pbinfo.ro/?pagina=probleme&id=106
