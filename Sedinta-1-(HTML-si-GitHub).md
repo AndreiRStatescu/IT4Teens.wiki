@@ -1,7 +1,7 @@
 - Cum sa lucram cu GitHub
 - Labirint de link-uri construit in echipa
 
-**Exemplu:** Harta Timisoarei:
+**Exemplu:** Harta Timisoarei - creeam urmatoarele fisiere, toate in acelasi folder:
 
 Fisierul `opera.html`:
 ```
